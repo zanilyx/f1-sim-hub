@@ -445,7 +445,7 @@ The license terms are defined in the `LICENSE` file in this repository and may c
 ---
 
 _Maintainer note:_  
-I’m actively working on this project, but progress will be **intermittent while I prepare for my finals**. Contributions are not currently accepted due to the restrictive license, but feedback and ideas via issues are welcome.
+I’m actively working on this project, but progress will be **intermittent while I prepare for my finals**. Contributions are not currently accepted(Depends**) due to the restrictive license, but feedback and ideas via issues are welcome.
 
 ## F1 Race Viewer
 
