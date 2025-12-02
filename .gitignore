@@ -1,0 +1,17 @@
+# Build artifacts (Rust / Cargo)
+target/
+**/target/
+
+# Windows binaries / debug files
+*.dll
+*.exe
+*.d
+*.pdb
+
+# Logs
+*.log
+
+# Python cache
+__pycache__/
+
+
